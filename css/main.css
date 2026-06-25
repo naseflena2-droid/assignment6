@@ -1,0 +1,683 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+}
+
+.mynav{
+    background-color: #0b0e13;
+    color: white;
+    padding: 10px 0px 10px 70px;
+    position:fixed;
+    z-index: 10;
+    width: 100%;
+}
+.d-flex{
+    padding: 0px 60px 0px 0px;
+}
+.navbar-brand span{
+    color: #cbfe1c;
+    font-size:x-large;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.navbar-brand::selection{
+    background-color: #cbfe1c;
+    color: black;
+}
+.home-link{
+    color: #cbfe1c !important;
+}
+.home-link::selection{
+    background-color: #cbfe1c;
+    color: black;
+}
+.nav-link{
+    color: white;
+}
+.nav-link::selection{
+    background-color: #cbfe1c;
+    color: black;
+}
+.nav-link:hover{
+    color: #cbfe1c;
+}
+.do-link{
+    color: white !important;
+}
+.do-link::selection{
+    background-color: #cbfe1c;
+    color: #0b0e13;
+}
+.sign-in{
+    background-color: #cbfe1c;
+    width: 80px;
+    color: black;
+}
+
+.homesection{
+    position: relative;
+    background-image:url(../images/hero-bg.jpg);
+    background-size:cover;
+    background-position: center;
+    height:100vh;
+    background-attachment: fixed;
+}
+.overlay{
+    position: absolute;
+    top:0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.9);
+    z-index: 1;
+}
+.content{
+    position: relative;
+    z-index: 2;
+    color: white;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 70px;
+    padding: 100px 0px 0px 70px;
+}
+.content span{
+    color: #cbfe1c;
+}
+.content::selection{
+    background-color: #cbfe1c;
+    color: #0b0e13;
+}
+.text{
+    color: white;
+    position: relative;
+    z-index: 3;
+    padding: 0px 0px 0px 70px;
+}
+.text::selection{
+    color: #0b0e13;
+    background-color: #cbfe1c;
+}
+.start{
+    width: 200px;
+    background-color: #cbfe1c;
+    height: 60px;
+    z-index: 4;
+    position: relative;
+    border-radius: 5px;
+    border: 1px solid #cbfe1c;
+    margin: 10px 0px 0px 70px;
+    font-weight: bold;
+}
+.start::selection{
+    color: #0b0e13;
+    background-color: #cbfe1c;
+}
+.watch{
+    width: 200px;
+    background-color: transparent;
+    height: 60px;
+    z-index: 4;
+    position: relative;
+    border-radius: 5px;
+    border: 2px solid #cbfe1c;
+    margin: 10px 0px 0px 7px;
+    color: #cbfe1c;
+    font-weight: bold;
+}
+.watch::selection{
+    color: #0b0e13;
+    background-color: #cbfe1c;
+}
+.watch:hover{
+    background-color: #cbfe1c;
+    color: #0b0e13;
+}
+.border img{
+    width: 35%;
+    position: absolute;
+    top:114px;
+    left: 700px;
+    z-index: 5;
+    border: 4px solid #cbfe1c;
+    border-radius: 5px;
+}
+.border::selection{
+    color: #0b0e13;
+    background-color: #cbfe1c;
+    position: relative;
+}
+.sborder{
+  position: absolute;
+  z-index: 6;
+  border: 1px solid rgb(11, 14, 19) ;
+  border-radius: 5px;
+  background-color: rgb(11, 14, 19);
+  width: 150px;
+  text-align: center;
+  top:530px;
+  left:680px;
+  color: white;
+}
+
+.ourgames{
+    background-color: rgb(11, 14, 19);
+    padding: 80px 0px 0px 0px;
+}
+.ourgames::selection{
+    color: #0b0e13;
+    background-color: #cbfe1c;
+}
+.games{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    color: #cbfe1c;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.games::before{
+    content: "";
+    flex: 1;
+    height: 2px;
+    background: #cbfe1c;
+    margin: 0px 15px;
+}
+.games::after{
+    content: "";
+    flex: 1;
+    height: 2px;
+    background: #cbfe1c;
+    margin: 0px 15px;
+}
+.span1{
+    font-size: 40px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+   padding: 0px 0px 0px 500;
+    color: white;
+}
+.divs{
+    display: flex;
+    position: relative;
+}
+.one img{
+    width: 70%;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    margin: 10px 0px 20px 80px;
+}
+.two img{
+    width: 70%;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    margin: 10px 0px 20px 80px;
+}
+.three img{
+    width: 70%;
+    border-radius: 10px;
+    border: 1px solid transparent;
+    margin: 10px 0px 20px 80px;
+}
+.button{
+    width: 18%;
+    height: 10%;
+    border: 1px solid #cbfe1c;
+    border-radius: 5px;
+    background-color: transparent;
+    color: #cbfe1c;
+    font-weight: bold;
+    position: absolute;
+    left: 55%;
+}
+.button:hover{
+    background-color: #cbfe1c;
+    color: #0b0e13;
+}
+.part3{
+    padding:170px 0px 0px 0px;
+}
+.do{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    color: #cbfe1c;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.do::before{
+    content: "";
+    flex: 1;
+    height: 2px;
+    background: #cbfe1c;
+    margin: 0px 15px;
+}
+.do::after{
+    content: "";
+    flex: 1;
+    height: 2px;
+    background: #cbfe1c;
+    margin: 0px 15px;
+}
+.span2{
+    text-align: center;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+}
+.span4{
+    color: white;
+    padding: 0px 0px 0px 350px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 47px;
+}
+.span{
+    color: #cbfe1c;
+}
+.part3 span{
+    color: #cbfe1c;
+}
+.pcgame{
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 20%;
+    height: 250px;
+    margin: 10px 0px 10px 80px;
+    color: white;
+    background-color: rgb(26, 26, 26);
+    font-size: 20px;
+    font-weight: bold;
+    align-content: center;
+    text-align:center ;
+}
+.pcgame:hover{
+    border: 1px solid #cbfe1c;
+    border-radius: 5px;
+}
+.mobile{
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 20%;
+    height: 250px;
+    margin: 10px 0px 10px 80px;
+    color: white;
+    background-color: rgb(26, 26, 26);
+    font-size: 20px;
+    font-weight: bold;
+    align-content: center;
+    text-align:center ;
+}
+.mobile:hover{
+    border: 1px solid #cbfe1c;
+    border-radius: 5px;
+}
+.playstation{
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin: 10px 0px 10px 80px;
+    color: white;
+    background-color: rgb(26, 26, 26);
+    width: 20%;
+    height: 250px;
+}
+.playstation img{
+    width: 100%;
+    border-radius: 10px;
+    height: 250px;
+}
+.pcmobile{
+    display: flex;
+    padding: 5px 60px 0px 0px;
+}
+
+.AR{
+    display: flex;
+}
+
+.pcgamee{
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 19%;
+    height: 250px;
+    margin: 10px 0px 10px 80px;
+    color: white;
+    background-color: rgb(26, 26, 26);
+    font-size: 20px;
+    font-weight: bold;
+    align-content: center;
+    text-align:center ;
+}
+.pcgamee:hover{
+     border: 1px solid #cbfe1c;
+    border-radius: 5px;
+}
+
+.playstationimg{
+    border: 1px solid gray;
+    border-radius: 10px;
+    margin: 10px 0px 10px 74px;
+    color: white;
+    background-color: rgb(26, 26, 26);
+    width: 18%;
+    height: 250px;
+    
+}
+.playstationimg img{
+     width: 100%;
+    border-radius: 10px;
+    height: 250px;
+   
+}
+.pcgameee{
+     border: 1px solid gray;
+    border-radius: 10px;
+    width: 18%;
+    height: 250px;
+    margin: 10px 0px 10px 70px;
+    color: white;
+    background-color: rgb(26, 26, 26);
+    font-size: 20px;
+    font-weight: bold;
+    align-content: center;
+    text-align:center ;
+}
+.pcgameee:hover{
+     border: 1px solid #cbfe1c;
+    border-radius: 5px;
+}
+.pcgameeee{
+     border: 1px solid gray;
+    border-radius: 10px;
+    width: 18%;
+    height: 250px;
+    margin: 10px 0px 10px 77px;
+    color: white;
+    background-color: rgb(26, 26, 26);
+    font-size: 20px;
+    font-weight: bold;
+    align-content: center;
+    text-align:center ;
+}
+.pcgameeee:hover{
+     border: 1px solid #cbfe1c;
+    border-radius: 5px;
+}
+.carousel-indicators{
+    bottom:-100px;
+}
+.part4{
+
+    padding:80px 0px 10px 0px;
+}
+.span3{
+    font-size: 20px;
+    padding: 0px 0px 0px 400px;
+}
+.people{
+   display: flex;
+    padding: 10px 0px 10px 60px;
+
+}
+.alex{
+   position: relative;
+
+}
+.layer{
+    background-color:rgba(0,0,0,0.9);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top:330px;
+    align-content: flex-end;
+    opacity: 1;
+    color: white;
+    transition: opacity 1s;
+    transition: top 1s;
+    
+    
+}
+.alex:hover .layer{
+    opacity: 0;
+}
+.alex .layer{
+top:0;
+    transition: top 1s;
+}
+.ali{
+   position: relative;
+}
+
+.layer{
+    background-color:rgba(0,0,0,0.9);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top:330px;
+    align-content: flex-end;
+    opacity: 1;
+    color: white;
+    transition: opacity 1s;
+    transition: top 1s;
+    
+    
+}
+.ali:hover .layer{
+    opacity: 0;
+}
+.ali .layer{
+top:0;
+    transition: top 1s;
+}
+
+.viper{
+   position: relative;
+}
+
+.layer{
+    background-color:rgba(0,0,0,0.9);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top:330px;
+    align-content: flex-end;
+    opacity: 1;
+    color: white;
+    transition: opacity 1s;
+    transition: top 1s;
+    
+    
+}
+.viper:hover .layer{
+    opacity: 0;
+}
+.viper .layer{
+top:0;
+    transition: top 1s;
+}
+.saga{
+   position: relative;
+}
+
+.layer{
+    background-color:rgba(0,0,0,0.9);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top:330px;
+    align-content: flex-end;
+    opacity: 1;
+    color: white;
+    transition: opacity 1s;
+    transition: top 1s;
+    
+    
+}
+.saga:hover .layer{
+    opacity: 0;
+
+}
+.saga .layer{
+top:0;
+    transition: top 1s;
+}
+
+.peoplee{
+    display: flex;
+      padding: 10px 0px 10px 60px;
+}
+.part5{
+    padding: 80px 0px 0px 0px;
+}
+.game{
+    font-size: 16px;
+    color: gray;
+    
+}
+.location{
+    border: 1px solid transparent;
+    width: 50%;
+    background-color: rgb(30,41,57);
+    border-radius: 8px;
+    padding: 20px ;
+
+}
+.number{
+    border: 1px solid transparent;
+    width: 50%;
+    background-color: rgb(30,41,57);
+    border-radius: 8px;
+    padding: 20px ;
+    margin: 25px 0px 25px 0px;
+
+}
+.address{
+    border: 1px solid transparent;
+    width: 50%;
+    background-color: rgb(30,41,57);
+    border-radius: 8px;
+    padding: 20px ;
+ margin: 0px 0px 25px 0px;
+}
+.join{
+    border: 1px solid transparent;
+    width: 50%;
+    background-color: rgb(30,41,57);
+    border-radius: 8px;
+    padding: 20px ;
+}
+.username{
+    width: 25%;
+    font-size: 16px;
+}
+.classitem{
+    width: 70%;
+    
+}
+.classitem2{
+    width: 40%;
+    border: 1px solid transparent;
+    margin: 0px 200px 0px 0px;
+    text-align: center;
+    background-color: rgb(30,41,57);
+    border-radius: 7px;
+    
+}
+.content{
+    display: flex;
+    margin: 0px 0px 0px 20px;
+}
+#name{
+    background-color: #0b0e13;
+    width: 200px;
+    padding: 0px 0px 0px 15px;
+}
+#email{
+     background-color: #0b0e13;
+    width: 200px;
+    padding: 0px 0px 0px 15px;
+  width: 500px;
+  font-size: small;
+  .label{
+    font-size: small;
+  }
+}
+.buttonsend{
+    background-color: #cbfe1c;
+    border-radius: 5px;
+    width: 400px;
+    font-size: 20;
+    
+}
+.footer{
+    background-color: black;
+    padding: 70px 0px 30px 0px;
+    color: white;
+    
+}
+.footer::selection{
+    background-color: #cbfe1c;
+    color: black;
+}
+.p1{
+display: flex;
+}
+.partt1{
+    width: 263px;
+    margin:  0px 0px 0px 60px ;
+   
+}
+.partt1 h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    color: #cbfe1c;
+}
+.partt2{
+    margin:  0px 0px 0px 60px;
+    width: 20%;
+}
+.partt2 h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    color:white;
+}
+.partt2 p:hover {
+    color: #cbfe1c;
+}
+.partt3{
+    margin:  0px 0px 0px 60px;
+    width: 20%;
+}
+.partt3 h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    color: white;
+}
+.partt3 p:hover {
+    color: #cbfe1c;
+}
+
+.partt4{
+    margin:  0px 0px 0px 60px;
+    width: 20%;
+}
+.partt4 h3{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    color: white;
+}
+.partt4 p:hover {
+    color: #cbfe1c;
+}
+.p2{
+    display: flex;
+   /* justify-content: space-between;*/
+    padding: 0px 0px 0px 900px;
+    justify-content: space-evenly;
+   
+}
+.p2 p:hover{
+    color: #cbfe1c;
+}
